@@ -1,0 +1,16 @@
+{
+  "name": "team_agent_2",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.2.0",
+    "@opencode-ai/sdk": "^1.1.26"
+  }
+}
